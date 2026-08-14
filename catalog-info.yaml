@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: reviews
+  title: reviews
+  description: Reviews API
+  annotations:
+    contract-first-idp.github.io/scm-provider: github
+    contract-first-idp.github.io/scm-host: github.com
+    contract-first-idp.github.io/domain-org: contract-first-idp-test
+    contract-first-idp.github.io/domain-repo: customer-experience-domain
+    contract-first-idp.github.io/repository-name: bookinfo-reviews-api
+    contract-first-idp.github.io/schema-registry-group-id: io.github.cfidp.bookinfo
+    contract-first-idp.github.io/schema-registry-artifact-id: reviews
+spec:
+  type: openapi
+  lifecycle: production
+  owner: group:default/domain-maintainers
+  system: system:default/bookinfo
+  definition:
+    $text: ./specification.yaml
